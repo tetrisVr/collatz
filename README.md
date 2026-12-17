@@ -9,7 +9,7 @@
 
 ## Файлы в репозитории
 * `collatz_fractal_model.pdf` — полный текст статьи с доказательствами.
-* `collatz_fractal_model.tex` — исходный код статьи в LaTeX.
+* `collatz_fractal_model.txt` — исходный код статьи в LaTeX.
 * `fractal_collatz.py` — скрипт на Python для генерации графика и поиска целочисленных узлов.
 
 ## Запуск скрипта, который строит график
